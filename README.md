@@ -133,7 +133,7 @@ Dự án này được xây dựng dựa trên các thư viện và model mã ng
 - **[`tumuyan2/realsr-models` (Hugging Face)](https://huggingface.co/tumuyan2/realsr-models)** & **[`RealSR-NCNN-Android`](https://github.com/tumuyan2/RealSR-NCNN-Android)** — Nguồn chuyển đổi và đóng gói các model siêu phân giải sang định dạng NCNN (`.param` / `.bin`).
 - **3 model mặc định sử dụng trong ứng dụng (tải từ Hugging Face `tumuyan2/realsr-models`):**
   - **`realesr-general-v3`** — Thuộc dự án [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (`xinntao`).
-  - **`ESRGAN-Nomos8kSC`** — Nguồn gốc từ [OpenModelDB](https://openmodeldb.info/).
+  - **`ESRGAN-Nomos8kSC`** — Tác giả **Philip Hofmann (Phips / Helaman)** ([Hugging Face](https://huggingface.co/Phips/4xNomos8kSC) · [OpenModelDB](https://openmodeldb.info/models/4x-Nomos8kSC), giấy phép CC BY 4.0).
   - **`ESRGAN-UltraSharp-fp16`** — Tác giả **Kim2091** ([Hugging Face](https://huggingface.co/Kim2091/UltraSharp/tree/main/NCNN), giấy phép CC BY-NC-SA 4.0).
 
 ## Giấy phép
