@@ -134,7 +134,7 @@ Dự án này được xây dựng dựa trên các thư viện và model mã ng
 - **3 model mặc định sử dụng trong ứng dụng (tải từ Hugging Face `tumuyan2/realsr-models`):**
   - **`realesr-general-v3`** — Thuộc dự án [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (`xinntao`).
   - **`ESRGAN-Nomos8kSC`** — Nguồn gốc từ [OpenModelDB](https://openmodeldb.info/).
-  - **`ESRGAN-UltraSharp-fp16`** — Nguồn gốc từ [OpenModelDB](https://openmodeldb.info/).
+  - **`ESRGAN-UltraSharp-fp16`** — Tác giả **Kim2091** ([Hugging Face](https://huggingface.co/Kim2091/UltraSharp/tree/main/NCNN), giấy phép CC BY-NC-SA 4.0).
 
 ## Giấy phép
 "Mã nguồn ứng dụng được phát hành theo giấy phép MIT. Các model AI giữ nguyên giấy phép gốc từ tác giả tương ứng (Real-ESRGAN / OpenModelDB / tumuyan2).
