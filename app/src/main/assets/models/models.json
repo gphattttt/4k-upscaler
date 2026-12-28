@@ -1,0 +1,34 @@
+{
+  "models": [
+    {
+      "id": "realesr-general-x4v3",
+      "displayName": "RealESR General v3 - Nhanh (4x)",
+      "category": "PHOTO",
+      "scale": 4,
+      "tileSize": 256,
+      "tilePad": 16,
+      "paramPath": "models/models-RealeSR-general-v3/x4.param",
+      "binPath": "models/models-RealeSR-general-v3/x4.bin"
+    },
+    {
+      "id": "esrgan-nomos8k-sc-x4",
+      "displayName": "ESRGAN Nomos8kSC - Ảnh thật chi tiết (4x)",
+      "category": "PHOTO",
+      "scale": 4,
+      "tileSize": 256,
+      "tilePad": 16,
+      "paramPath": "models/models-ESRGAN-Nomos8kSC/x4.param",
+      "binPath": "models/models-ESRGAN-Nomos8kSC/x4.bin"
+    },
+    {
+      "id": "esrgan-ultrasharp-fp16-x4",
+      "displayName": "ESRGAN UltraSharp FP16 - Siêu nét (4x)",
+      "category": "PHOTO",
+      "scale": 4,
+      "tileSize": 256,
+      "tilePad": 16,
+      "paramPath": "models/models-ESRGAN-UltraSharp-fp16/x4.param",
+      "binPath": "models/models-ESRGAN-UltraSharp-fp16/x4.bin"
+    }
+  ]
+}

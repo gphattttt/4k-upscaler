@@ -1,0 +1,48 @@
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+.cxx/
+app/.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.hprof
+
+# Local SDK & Signing secrets (NEVER commit these!)
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.pk8
+keystore.properties
+!keystore.properties.example
+
+# IDE & OS temporary files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.log
+hs_err_pid*
+
+# Heavy binary assets & prebuilt native libs (download per README.md)
+# Model weight files (~69 MB total) - keep models.json and .param files tracked
+app/src/main/assets/models/**/*.bin
+# Prebuilt NCNN Android Vulkan libraries (~18+ MB)
+app/src/main/cpp/ncnn/
+app/src/main/cpp/ncnn-android-vulkan/
+
+agents.md
+spec.md
