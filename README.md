@@ -11,7 +11,7 @@
 
 | Ảnh mẫu | Trước (Before) | Sau (After — Upscale 4K) |
 | :--- | :---: | :---: |
-| **Mẫu 1 — Chi tiết / Phong cảnh** (`sample1`) | ![Before 1](picture/before/sample1.jpg) | ![After 1](picture/after/sample1.png) |
+| **Mẫu 1 — Chi tiết / Phong cảnh** (`sample1`) | ![Before 1](picture/before/sample1.jpeg) | ![After 1](picture/after/sample1.png) |
 
 ---
 
